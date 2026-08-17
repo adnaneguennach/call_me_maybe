@@ -1,0 +1,28 @@
+[project]
+name = "call-me-maybe"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Adnane Guennach", email = "127617154+adnaneguennach@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.14.0",
+    "huggingface-hub>=1.27.0",
+    "numpy>=2.5.2",
+    "pydantic>=2.13.4",
+    "torch>=2.13.0",
+    "transformers>=5.15.0",
+    "llm_sdk",
+]
+
+[project.scripts]
+call-me-maybe = "call_me_maybe:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+llm_sdk = { path = "llm_sdk" }

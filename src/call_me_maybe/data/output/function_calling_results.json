@@ -1,0 +1,82 @@
+[
+  {
+    "name": "fn_multiply_numbers",
+    "prompt": "What is the product of 3 and 5?",
+    "parameters": {
+      "a": 3.0,
+      "b": 5.0
+    }
+  },
+  {
+    "name": "fn_multiply_numbers",
+    "prompt": "What is the product of 12 and 4?",
+    "parameters": {
+      "a": 12.0,
+      "b": 4.0
+    }
+  },
+  {
+    "name": "fn_is_even",
+    "prompt": "Is 4 an even number?",
+    "parameters": {}
+  },
+  {
+    "name": "fn_is_even",
+    "prompt": "Is 7 an even number?",
+    "parameters": {}
+  },
+  {
+    "name": "fn_calculate_compound_interest",
+    "prompt": "Calculate compound interest on 1234567.89 at 0.0375 rate for 23 years",
+    "parameters": {
+      "principal": 1234567.89,
+      "rate": 0.0375
+    }
+  },
+  {
+    "name": "fn_execute_sql_query",
+    "prompt": "Execute SQL query 'SELECT * FROM users' on the production database",
+    "parameters": {
+      "database": "production",
+      "query": "SELECT * FROM users"
+    }
+  },
+  {
+    "name": "fn_execute_sql_query",
+    "prompt": "Run the query 'INSERT INTO logs VALUES (1, 2, 3)' on the system database",
+    "parameters": {
+      "query": "INSERT INTO logs VALUES",
+      "database": "system"
+    }
+  },
+  {
+    "name": "fn_read_file",
+    "prompt": "Read the file at /home/user/data.json with utf-8 encoding",
+    "parameters": {
+      "encoding": "utf-8",
+      "path": "/home/user/data.json"
+    }
+  },
+  {
+    "name": "fn_read_file",
+    "prompt": "Read C:\\Users\\john\\config.ini with latin-1 encoding",
+    "parameters": {
+      "encoding": "latin-1",
+      "path": "C:\\Users\\john\\config.ini"
+    }
+  },
+  {
+    "name": "fn_format_template",
+    "prompt": "Format template: Hello {user}'s profile!",
+    "parameters": {
+      "template": "Hello {user}'s profile!"
+    }
+  },
+  {
+    "name": "fn_format_template",
+    "prompt": "Format template: Say \"hello\" to {name}",
+    "parameters": {
+      "template": "Say"
+    }
+  }
+]
