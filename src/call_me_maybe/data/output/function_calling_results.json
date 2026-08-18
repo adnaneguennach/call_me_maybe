@@ -1,82 +1,87 @@
 [
   {
-    "name": "fn_multiply_numbers",
-    "prompt": "What is the product of 3 and 5?",
+    "prompt": "What is the sum of 2 and 3?",
+    "name": "fn_add_numbers",
     "parameters": {
-      "a": 3.0,
-      "b": 5.0
+      "a": 2.0,
+      "b": 3.0
     }
   },
   {
-    "name": "fn_multiply_numbers",
-    "prompt": "What is the product of 12 and 4?",
+    "prompt": "What is the sum of 265 and 345?",
+    "name": "fn_add_numbers",
     "parameters": {
-      "a": 12.0,
-      "b": 4.0
+      "a": 265.0,
+      "b": 345.0
     }
   },
   {
-    "name": "fn_is_even",
-    "prompt": "Is 4 an even number?",
-    "parameters": {}
-  },
-  {
-    "name": "fn_is_even",
-    "prompt": "Is 7 an even number?",
-    "parameters": {}
-  },
-  {
-    "name": "fn_calculate_compound_interest",
-    "prompt": "Calculate compound interest on 1234567.89 at 0.0375 rate for 23 years",
+    "prompt": "Greet shrek",
+    "name": "fn_greet",
     "parameters": {
-      "principal": 1234567.89,
-      "rate": 0.0375
+      "name": "shrek"
     }
   },
   {
-    "name": "fn_execute_sql_query",
-    "prompt": "Execute SQL query 'SELECT * FROM users' on the production database",
+    "prompt": "Greet john",
+    "name": "fn_greet",
     "parameters": {
-      "database": "production",
-      "query": "SELECT * FROM users"
+      "name": "john"
     }
   },
   {
-    "name": "fn_execute_sql_query",
-    "prompt": "Run the query 'INSERT INTO logs VALUES (1, 2, 3)' on the system database",
+    "prompt": "Reverse the string 'hello'",
+    "name": "fn_reverse_string",
     "parameters": {
-      "query": "INSERT INTO logs VALUES",
-      "database": "system"
+      "s": "hello"
     }
   },
   {
-    "name": "fn_read_file",
-    "prompt": "Read the file at /home/user/data.json with utf-8 encoding",
+    "prompt": "Reverse the string 'world'",
+    "name": "fn_reverse_string",
     "parameters": {
-      "encoding": "utf-8",
-      "path": "/home/user/data.json"
+      "s": "world"
     }
   },
   {
-    "name": "fn_read_file",
-    "prompt": "Read C:\\Users\\john\\config.ini with latin-1 encoding",
+    "prompt": "What is the square root of 16?",
+    "name": "fn_get_square_root",
     "parameters": {
-      "encoding": "latin-1",
-      "path": "C:\\Users\\john\\config.ini"
+      "a": 16.0
     }
   },
   {
-    "name": "fn_format_template",
-    "prompt": "Format template: Hello {user}'s profile!",
+    "prompt": "Calculate the square root of 144",
+    "name": "fn_get_square_root",
     "parameters": {
-      "template": "Hello {user}'s profile!"
+      "a": 144.0
     }
   },
   {
-    "name": "fn_format_template",
-    "prompt": "Format template: Say \"hello\" to {name}",
+    "prompt": "Replace all numbers in \"Hello 34 I'm 233 years old\" with NUMBERS",
+    "name": "fn_substitute_string_with_regex",
     "parameters": {
-      "template": "Say"
+      "source_string": "Hello 34 I'm 233 years old",
+      "regex": "NUMBERS",
+      "replacement": "NUMBERS"
+    }
+  },
+  {
+    "prompt": "Replace all vowels in 'Programming is fun' with asterisks",
+    "name": "fn_substitute_string_with_regex",
+    "parameters": {
+      "source_string": "Programming is fun' with asterisks",
+      "regex": "a",
+      "replacement": "asterisks"
+    }
+  },
+  {
+    "prompt": "Substitute the word 'cat' with 'dog' in 'The cat sat on the mat with another cat'",
+    "name": "fn_substitute_string_with_regex",
+    "parameters": {
+      "regex": "cat",
+      "replacement": "dog",
+      "source_string": "The cat sat on the mat with another cat"
     }
   }
 ]
